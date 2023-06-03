@@ -9,8 +9,10 @@ Here is an example of inserting data into a database
 
 `import polywrapper
 connection = polywrapper.PolyClient("node2.lunes.host:27106", "Better_Password", "ExampleDB")
+
 res = connection.insert("Hello", "World")
 print(res)
+`
 This will return {"Status": "Success"} if it works.`
 
 ### You can also input sub level JSON and lists
